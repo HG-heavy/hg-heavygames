@@ -1,0 +1,22 @@
+HG — HEAVY GAMES | PACOTE PARA GITHUB PAGES
+
+PUBLICAR GRATUITAMENTE
+1. Extrai este ZIP para uma pasta no computador.
+2. Cria ou inicia sessão em https://github.com/ .
+3. Carrega em New repository.
+4. Nome do repositório: hg-heavy-games
+5. Escolhe Public e cria o repositório.
+6. Dentro do repositório, escolhe Add file > Upload files.
+7. Envia o ficheiro index.html que está nesta pasta (não envies o ZIP).
+8. Carrega em Commit changes.
+9. Abre Settings > Pages.
+10. Em Build and deployment, escolhe Deploy from a branch.
+11. Branch: main; pasta: /(root). Carrega Save.
+12. Aguarda a publicação. O endereço será https://TEU-NOME.github.io/hg-heavy-games/
+
+NOTAS IMPORTANTES
+- Este pacote está preparado para GitHub Pages (site estático); não inclui o _worker.js do Cloudflare.
+- O vídeo HG já publicado é apresentado como vídeo em destaque: https://youtu.be/3TV8FCJyFYc
+- A lista automática de todos os vídeos do YouTube requer um serviço/API externo; GitHub Pages não executa funções de servidor.
+- O formulário de feedback e algumas definições do painel usam armazenamento local do navegador. Isso não envia feedback para uma caixa de entrada central nem sincroniza entre visitantes.
+- O código/palavra-passe visual do painel é apenas demonstração, não autenticação segura. Não guardes segredos ou dados privados no HTML público.
